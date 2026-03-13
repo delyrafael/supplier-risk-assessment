@@ -1,0 +1,9 @@
+supplier_id,name,country,region,city,product_category,annual_value_usd,shipping_route,risk_baseline,lat,lon
+SUP001,TaiwanChip Electronics,Taiwan,East Asia,Hsinchu,Semiconductor,4500000,Pacific Ocean Route,25,24.8138,120.9675
+SUP002,Gulf Petrochem Solutions,Saudi Arabia,Middle East,Dammam,Petrochemical/Plastics,7200000,Strait of Hormuz,40,26.4367,50.1035
+SUP003,Dhaka Textile Industries,Bangladesh,South Asia,Dhaka,Textile/Apparel,1800000,Bay of Bengal Route,35,23.8103,90.4125
+SUP004,Rotterdam Logistics Hub,Netherlands,Europe,Rotterdam,Logistics/3PL,3100000,North Sea Route,15,51.9244,4.4777
+SUP005,Shanghai Components Co,China,East Asia,Shanghai,Electronics Assembly,5600000,South China Sea Route,30,31.2304,121.4737
+SUP006,Mumbai Chemical Works,India,South Asia,Mumbai,Specialty Chemicals,2300000,Arabian Sea Route,20,19.0760,72.8777
+SUP007,Istanbul Manufacturing,Turkey,Middle East/Europe,Istanbul,Metal Fabrication,1950000,Bosphorus Strait,28,41.0082,28.9784
+SUP008,Lagos Resource Exports,Nigeria,West Africa,Lagos,Raw Materials,2700000,Gulf of Guinea Route,45,6.5244,3.3792

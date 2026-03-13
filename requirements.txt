@@ -1,0 +1,22 @@
+# Core
+pandas>=2.0.0
+numpy>=1.24.0
+
+# NLP
+transformers>=4.35.0
+torch>=2.0.0           # CPU version; or torch-cpu if you want lighter install
+spacy>=3.7.0
+# After pip install, also run: python -m spacy download en_core_web_sm
+
+# Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# Data ingestion
+requests>=2.31.0
+
+# Database
+# sqlite3 is built into Python — no extra install needed
+
+# Optional: sentence-transformers for semantic similarity (advanced use)
+# sentence-transformers>=2.2.0
